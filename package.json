@@ -1,0 +1,24 @@
+{
+  "name": "use-debug-state",
+  "version": "1.0.0",
+  "description": "Adds a debugger statement to setState",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Unn4m3DD/use-debug-state.git"
+  },
+  "keywords": [
+    "react",
+    "useState",
+    "debug"
+  ],
+  "author": "Unn4m3DD",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Unn4m3DD/use-debug-state/issues"
+  },
+  "homepage": "https://github.com/Unn4m3DD/use-debug-state#readme"
+}
