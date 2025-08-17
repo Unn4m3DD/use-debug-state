@@ -2,8 +2,24 @@
   "name": "use-debug-state",
   "version": "1.0.0",
   "description": "Adds a debugger statement to setState",
-  "main": "index.js",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
   "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -20,5 +36,12 @@
   "bugs": {
     "url": "https://github.com/Unn4m3DD/use-debug-state/issues"
   },
-  "homepage": "https://github.com/Unn4m3DD/use-debug-state#readme"
+  "homepage": "https://github.com/Unn4m3DD/use-debug-state#readme",
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  }
 }
